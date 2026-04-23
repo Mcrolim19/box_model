@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+p{
+background-color: lightpink;
+
+}
+a{
+    background-color: mistyrose;
+}
+#caixadeentrada 
+{   margin: 300px;
+    background-color:mistyrose;
+    text-align: center;
+    font-size: larger;
+    width: 700px;
+    height: 700px;
+}
+#segundonome
+{
+    margin: 300px;
+    background-color:rgb(255, 239, 225);
+    text-align: center;
+    font-size: larger;
+    width: 900px;
+    height: 700px;
+    border: 400%;
+}
